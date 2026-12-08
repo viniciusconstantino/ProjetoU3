@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Hunters</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Achei essa fonte mais divertida -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bibliotecas -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  <script src="https://unpkg.com/p5.collide2d"></script>
+
+  <!-- Classes -->
+  <script src="Nave.js"></script>
+  <script src="Inimigo.js"></script>
+  <script src="Bala.js"></script>
+  <script src="PowerUp.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <main>
+    <h1>🚀 Space Hunters</h1>
+    <p class="subtitulo">Programação Orientada a Objetos</p>
+
+    <div id="area-jogo"></div>
+
+    <div id="tela-inicio" class="painel">
+      <h2>Prepare-se para a caçada espacial!</h2>
+      <p>Mova sua nave, atire nos inimigos e sobreviva o máximo que puder.</p>
+      <button onclick="iniciarJogo()">Começar jogo</button>
+    </div>
+
+    <div id="tela-fim" class="painel" style="display: none;">
+      <h2>Game Over!</h2>
+      <p id="resultado">Pontuação: 0</p>
+      <button onclick="iniciarJogo()">Jogar novamente</button>
+    </div>
+
+    <div class="instrucoes">
+      <p><strong>Controles:</strong> ← → ou A / D para mover • <strong>ESPAÇO</strong> para atirar</p>
+      <p><span class="vida">●</span> Verde: +25 de vida &nbsp; <span class="escudo">●</span> Roxo: escudo por 5 segundos</p>
+      <p><span class="tempo">●</span> Amarelo: <strong>tempo lento</strong> por 5 segundos</p>
+      <p>Inimigo rosa: 1 acerto • Inimigo laranja: 3 acertos</p>
+    </div>
+  </main>
+</body>
+</html>

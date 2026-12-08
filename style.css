@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  padding: 15px;
+  font-family: 'Fredoka', sans-serif;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(180deg, #24124d, #3b1673);
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+}
+
+h1 {
+  color: #ffe16b;
+  margin-bottom: 5px;
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0 #ff5db1;
+}
+
+.subtitulo {
+  color: #f8eaff;
+  font-size: 24px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+#area-jogo {
+  margin: 15px auto;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+  height: auto !important;
+  border: 4px solid #ff75bf;
+  border-radius: 14px;
+  box-shadow: 0 0 18px rgba(255, 117, 191, 0.35);
+}
+
+.painel {
+  background: #4b2f83;
+  border: 2px solid #ff9ddd;
+  border-radius: 14px;
+  margin: 15px 0;
+  padding: 18px;
+  color: white;
+}
+
+.painel h2 {
+  margin-top: 0;
+  color: #ffe16b;
+}
+
+button {
+  background: #40dba5;
+  color: #201545;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ffe16b;
+  transform: scale(1.04);
+}
+
+.instrucoes {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #f7edff;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 15px;
+}
+
+.vida {
+  color: #4be3a1;
+}
+
+.escudo {
+  color: #b48cff;
+}
+
+.tempo {
+  color: #ffe16b;
+}
